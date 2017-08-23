@@ -1,4 +1,3 @@
-Welcome to the storage wiki!
 
 # Network
-[]
+[OSI 7 계층]()
